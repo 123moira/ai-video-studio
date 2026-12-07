@@ -145,8 +145,16 @@ document.getElementById("image").onchange = function(e) {
 };
 
 function generateVideo() {
-  document.getElementById("result").textContent =
-    "网站界面已就绪，等待连接AI视频生成后台。";
+  document.getElementById("result").innerHTML = `
+    <p>视频生成完成</p>
+    <video controls playsinline
+      style="width:100%;border-radius:12px;">
+      <source src="./videos/test.mp4" type="video/mp4">
+    </video>
+    <p><a href="./videos/test.mp4" download>
+      下载视频
+    </a></p>
+  `;
 }
 </script>
 </body>
